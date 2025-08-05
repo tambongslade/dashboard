@@ -49,7 +49,7 @@ The `Dashboard` component (`src/components/Dashboard.tsx:26`) is the central orc
 - Renders stats cards and various chart visualizations
 
 #### Data Flow
-- Dashboard fetches data from `http://217.65.144.32:8050//api/summary` (line 38)
+- Dashboard fetches data from `https://darkness-pulse-calibration-continuing.trycloudflare.com///api/summary` (line 38)
 - API data is transformed for chart consumption (Recharts format) starting at line 99
 - Export functionality downloads CSV from `/api/export` endpoint (line 51-69)
 - Loading states and error handling with retry functionality (lines 71-95)
@@ -74,7 +74,7 @@ The `Dashboard` component (`src/components/Dashboard.tsx:26`) is the central orc
 - **vercel.json**: Vercel deployment configuration for SPA routing
 
 ### API Integration
-- Backend API hosted at `http://217.65.144.32:8050//api/`
+- Backend API hosted at `https://darkness-pulse-calibration-continuing.trycloudflare.com///api/`
 - `/summary` endpoint provides analytics data with structure defined in `ApiData` interface (lines 7-24)
 - `/export` endpoint returns CSV file for data export
 - Error handling with user-friendly messages and retry functionality

@@ -36,7 +36,7 @@ const Dashboard = () => {
   const fetchData = async () => {
     try {
       setLoading(true)
-      const response = await fetch('http://217.65.144.32:8050/api/summary')
+      const response = await fetch('https://darkness-pulse-calibration-continuing.trycloudflare.com/api/summary')
       if (!response.ok) {
         throw new Error('Failed to fetch data')
       }
@@ -51,7 +51,7 @@ const Dashboard = () => {
 
   const handleExport = async () => {
     try {
-      const response = await fetch('http://217.65.144.32:8050/api/export')
+      const response = await fetch('https://darkness-pulse-calibration-continuing.trycloudflare.com/api/export')
       if (!response.ok) {
         throw new Error('Failed to export data')
       }
